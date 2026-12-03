@@ -1,6 +1,6 @@
 {
   "microsoft": {
-    "alerted": true,
-    "fails": 4
+    "alerted": false,
+    "fails": 0
   }
 }
