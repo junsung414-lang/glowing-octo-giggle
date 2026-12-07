@@ -826,6 +826,16 @@
     "title": "2027 Career Enhanced Re-Start Program: Data Center Operation Trainee, DCO (Data Center Operations)",
     "url": "https://www.amazon.jobs/en/jobs/10621867/2027-career-enhanced-re-start-program-data-center-operation-trainee-dco-data-center-operations"
   },
+  "amazon:10621871": {
+    "company": "AWS Korea",
+    "kind": "정규직",
+    "reasons": [
+      "희망 직무 아님 (Data Center)"
+    ],
+    "screened": "2026-12-07T14:00:44Z",
+    "title": "2027 Career Enhanced Re-Start Program: Data Center Operation Trainee, DCO (Data Center Operations)",
+    "url": "https://www.amazon.jobs/en/jobs/10621871/2027-career-enhanced-re-start-program-data-center-operation-trainee-dco-data-center-operations"
+  },
   "amazon:3168313": {
     "company": "AWS Korea",
     "kind": "정규직",
@@ -1354,6 +1364,17 @@
     "screened": "2026-11-22T08:02:31Z",
     "title": "Agentic Data Cloud Sales Specialist II, Google Cloud (Korean, English)",
     "url": "https://www.google.com/about/careers/applications/jobs/results/88291067501126342-agentic-data-cloud-sales-specialist-ii-google-cloud-korean-english"
+  },
+  "google:88661088597353158": {
+    "company": "Google Korea",
+    "kind": "정규직",
+    "reasons": [
+      "필수 경력 9년 이상",
+      "희망 직무 아님 (Data Center)"
+    ],
+    "screened": "2026-12-07T14:01:28Z",
+    "title": "Technical Operations Manager, Third-Party Data Centers (English, Korean)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/88661088597353158-technical-operations-manager-third-party-data-centers-english-korean"
   },
   "google:88960528348521158": {
     "company": "Google Korea",
