@@ -846,6 +846,16 @@
     "title": "2027 Career Enhanced Re-Start Program: Data Center Operation Trainee, DCO (Data Center Operations)",
     "url": "https://www.amazon.jobs/en/jobs/10621933/2027-career-enhanced-re-start-program-data-center-operation-trainee-dco-data-center-operations"
   },
+  "amazon:10622850": {
+    "company": "AWS Korea",
+    "kind": "정규직",
+    "reasons": [
+      "희망 직무 아님 (Data Center)"
+    ],
+    "screened": "2026-12-08T03:00:44Z",
+    "title": "2027 Career Enhanced Re-Start Program: Data Center Operation Trainee, DCO (Data Center Operations)",
+    "url": "https://www.amazon.jobs/en/jobs/10622850/2027-career-enhanced-re-start-program-data-center-operation-trainee-dco-data-center-operations"
+  },
   "amazon:3168313": {
     "company": "AWS Korea",
     "kind": "정규직",
@@ -1047,6 +1057,16 @@
     "screened": "2026-12-04T06:00:48Z",
     "title": "Digital Program Manager",
     "url": "https://jobs.apple.com/ko-kr/details/200697895-3631/digital-program-manager"
+  },
+  "apple:200698373": {
+    "company": "Apple Korea",
+    "kind": "정규직",
+    "reasons": [
+      "필수 경력 10년 이상"
+    ],
+    "screened": "2026-12-08T03:00:43Z",
+    "title": "PR Manager, Apple Watch, Home & Audio and Services  - Korea",
+    "url": "https://jobs.apple.com/ko-kr/details/200698373-3631/pr-manager-apple-watch-home-audio-and-services-korea"
   },
   "google:105180448719545030": {
     "company": "Google Korea",
