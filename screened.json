@@ -2262,5 +2262,15 @@
     "screened": "2026-12-18T01:01:16Z",
     "title": "Industry Advisor",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557139999"
+  },
+  "microsoft:1970393557146678": {
+    "company": "Microsoft Korea",
+    "kind": "정규직",
+    "reasons": [
+      "필수 경력 4년 이상"
+    ],
+    "screened": "2026-12-23T15:01:17Z",
+    "title": "Services Customer Operations Manager",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557146678"
   }
 }
